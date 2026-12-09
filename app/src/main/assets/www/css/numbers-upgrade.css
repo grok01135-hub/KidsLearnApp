@@ -1,0 +1,114 @@
+#numbers-upgrade-launcher {
+  position: fixed;
+  z-index: 9000;
+  right: 14px;
+  bottom: 82px;
+  border: 0;
+  border-radius: 28px;
+  padding: 13px 18px;
+  background: #087f8c;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  box-shadow: 0 4px 14px #0004;
+}
+#num-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: #101827dd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+#num-overlay * { box-sizing: border-box; }
+#num-overlay .num-panel {
+  width: min(100%, 720px);
+  max-height: 94vh;
+  overflow-y: auto;
+  background: #fff;
+  color: #202638;
+  border-radius: 20px;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+}
+#num-overlay .num-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+#num-overlay h2 { margin: 0; font-size: 22px; }
+#num-overlay .num-header p { margin: 5px 0 12px; color: #64748b; }
+#num-overlay button { cursor: pointer; }
+#num-overlay #num-close {
+  border: 0; border-radius: 50%; width: 38px; height: 38px;
+  background: #fee2e2; color: #991b1b; font-size: 20px;
+}
+#num-overlay .num-tabs {
+  display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0 16px;
+}
+#num-overlay .num-tabs button,
+#num-overlay .num-actions button,
+#num-overlay #num-check,
+#num-overlay #num-new-question,
+#num-overlay #num-quiz-next {
+  border: 0; border-radius: 10px; padding: 10px 13px;
+  background: #e0f2fe; color: #075985; font-weight: bold;
+}
+#num-overlay .num-tabs button.active { background: #087f8c; color: white; }
+#num-overlay .num-grid {
+  display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 5px;
+}
+#num-overlay .num-grid button {
+  border: 0; border-radius: 7px; padding: 9px 1px;
+  background: #e0f2fe; color: #075985; font-weight: bold;
+}
+#num-overlay .num-grid button:active { background: #087f8c; color: white; }
+#num-overlay .num-selected {
+  margin-top: 15px; padding: 12px; border-radius: 14px;
+  background: #ecfeff; display: flex; align-items: center; gap: 18px;
+}
+#num-overlay #num-big { font-size: 54px; font-weight: bold; color: #087f8c; }
+#num-overlay #num-words { font-size: 20px; font-weight: bold; margin: 4px; }
+#num-overlay #num-speak {
+  border: 0; border-radius: 9px; padding: 8px 12px;
+  background: #087f8c; color: white;
+}
+#num-overlay .num-section h3 { margin: 12px 0; }
+#num-overlay .num-trace-number {
+  text-align: center; color: #cbd5e1; font-size: 60px; font-weight: bold;
+}
+#num-overlay #num-canvas {
+  display: block; width: 100%; height: 210px; border: 2px dashed #94a3b8;
+  border-radius: 12px; background: #fff; touch-action: none;
+}
+#num-overlay .num-actions { display: flex; gap: 10px; margin-top: 10px; }
+#num-overlay .num-small { color: #64748b; font-size: 13px; }
+#num-overlay .num-math-card {
+  padding: 16px; border-radius: 14px; background: #f0f9ff; text-align: center;
+}
+#num-overlay #num-question { font-size: 32px; font-weight: bold; }
+#num-overlay #num-answer {
+  display: block; width: 100%; max-width: 220px; margin: 12px auto;
+  padding: 12px; border: 2px solid #94a3b8; border-radius: 10px; font-size: 20px;
+}
+#num-overlay #num-feedback, #num-overlay #num-quiz-feedback,
+#num-overlay #num-compare-feedback { font-weight: bold; min-height: 24px; }
+#num-overlay .num-compare-row,
+#num-overlay .num-quiz-options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+#num-overlay .num-compare-row button,
+#num-overlay .num-quiz-options button {
+  padding: 13px 8px; border: 0; border-radius: 10px;
+  background: #fef3c7; color: #854d0e; font-weight: bold; font-size: 17px;
+}
+#num-overlay .num-quiz-options { grid-template-columns: repeat(2, 1fr); }
+#num-overlay #num-quiz-next { margin-top: 10px; }
+@media (max-width: 420px) {
+  #num-overlay .num-panel { padding: 11px; }
+  #num-overlay .num-grid { gap: 3px; }
+  #num-overlay .num-grid button { padding: 8px 0; font-size: 12px; }
+  #numbers-upgrade-launcher { right: 9px; bottom: 72px; font-size: 13px; }
+}
