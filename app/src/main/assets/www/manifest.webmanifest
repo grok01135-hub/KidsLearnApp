@@ -1,0 +1,11 @@
+{
+  "name": "Play & Learn",
+  "short_name": "Play&Learn",
+  "description": "ABC, numbers, shapes, math, songs and pronunciation for kids. Works offline.",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#bfe9ff",
+  "theme_color": "#54a0ff",
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
